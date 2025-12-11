@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'EB Garamond',sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+  background-image: url('./assets/potfoliobg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width:100%;
+  height: 100%;
+  background-color:black;
+  color:white;
+  overflow-x: hidden;
+}
+.navbar{
+    box-shadow: -3px 2px 8px white;
+}
+.navlists ul li a{
+    text-decoration:none;
+    color:red;
+}
+.header,.contacthead,.s_head,.projecthead{
+    background: linear-gradient(to left,red,orange,red);
+    padding:1px;
+    background-clip: text;
+}
+.header h1,.contacthead h2,.s_head h1,.projecthead h1{
+   color:transparent;
+}
+.skill_words{
+    margin-top: 30px;
+}
+.move{
+    width:90%;
+    max-width:1500px;
+    margin-inline:auto;
+    overflow: hidden;
+    position: relative;
+    height:50px;
+    mask-image: linear-gradient(
+        to right,
+        rgba(0,0,0,0),
+        rgba(0,0,0,1) 20%,
+        rgba(0,0,0,1) 80%,
+        rgba(0,0,0,0)
+    );
+}
+@keyframes scroll{
+    to{
+        left:-200px;
+    }
+}
+.item{
+    width:160px;
+    height:30px;
+    list-style-type: none;
+    border-radius: 6px;
+    text-align:center;
+    padding:5px;
+    text-transform: capitalize;
+    position: absolute;
+    left:max(calc(160px*8), 100%);
+    animation-name:scroll;
+    animation-duration: 30s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    margin: 10px;
+    border:3px solid;
+    border-top-color:aqua;
+    border-right-color:rgb(12, 219, 133);
+    border-bottom-color:rgb(17, 236, 65);
+    border-left-color:rgb(48, 219, 14);
+    box-shadow:2px 2px 10px rgb(21, 255, 0),-2px -2px 10px aqua;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+}
+.item1{
+   animation-delay:calc(30s / 8 * (8 - 1)) ;
+}
+.item2{
+   animation-delay:calc(30s / 8 * (8 - 2)) ;
+}
+.item3{
+   animation-delay:calc(30s / 8 * (8 - 3)) ;
+}
+.item4{
+   animation-delay:calc(30s / 8 * (8 - 4)) ;
+}
+.item5{
+   animation-delay:calc(30s / 8 * (8 - 5)) ;
+}
+.item6{
+   animation-delay:calc(30s / 8 * (8 - 6)) ;
+}
+.item7{
+   animation-delay:calc(30s / 8 * (8 - 7)) ;
+}
+.item8{
+   animation-delay:calc(30s / 8 * (8 - 8)) ;
+}
+.email,.email i{
+    color:rgb(235, 231, 9);
+    margin-right:8px;
+}
+.phone,.phone i{
+    color:rgb(21, 255, 0);
+    margin-right:8px;
+}
+p{
+    font-family: EB Garamond,sans-serif;
+}
+@media screen and (min-width:481px) and (max-width:580px){
+.c_img{
+    display: none;
+}
+}
+.buttons button:nth-child(2) a{
+    color:rgb(13, 102, 235);
+}
+.buttons button:nth-child(3) a{
+    color:rgb(248, 3, 3);
+}
+.notification{
+    width:200px;
+    height:35px;
+    background-color: white;
+    position: absolute;
+    top:0px;
+    right:50%;
+    left:50%;
+    translate: -50%;
+    color:black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border:4px solid rgb(9, 248, 9);
+    border-radius:3px;
+    transition: all .4s ease;
+}
+.note{
+    top:80px;
+}

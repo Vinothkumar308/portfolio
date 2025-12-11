@@ -1,0 +1,380 @@
+@media screen and (min-width:768px){
+.navbar{
+    width:100%;
+    height:60px;
+    background-color: black;
+    color:white;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    padding: 10px;
+    position: fixed;
+    top:0;
+    left:0;
+    z-index: 2;
+}
+.header h1{
+    margin-bottom:-9px;
+}
+.navlists ul{
+    display: flex;
+    margin-left: 100px;
+    width:100%;
+    gap:5px;
+}
+.navlists ul li{
+    list-style: none;
+    padding:10px;
+    padding-right:20px;
+    color:red;
+    text-transform: capitalize;
+    position: relative;
+    font-size:18px;
+}
+.uu li::after{
+    content: "";
+    width:100%;
+    height:2px;
+    background-color: white;
+    position:absolute;
+    bottom:3px;
+    left:0;
+    transform-origin: bottom left;
+    transform:scale(0);
+    background: linear-gradient(to left,orange,red);
+    transition: all 0.5s ease-in-out;
+}
+.uu li:hover::after{
+    transform: scale(1);
+    transform-origin: bottom right;
+}
+.menu i{
+    display:none;
+}
+.home{
+    width:100vw;
+    padding:20px 35px;
+    margin-top: 35px;
+}
+.home .container{
+    width:100%;
+    display: flex;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: space-between;
+    gap:10px;
+}
+.datails{
+    flex: 1;
+    padding-right: 10px;
+    margin-top:5px;
+}
+.c_img{
+    width:300px;
+    height:300px;
+    object-fit: contain;
+    border-radius:50%;
+    border: 2px solid;
+    overflow:hidden;
+    margin-right: 20px;
+}
+.c_img img{
+    width:100%;
+    height:100%;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: all .3s ease;
+}
+.c_img img:hover{
+    transform: scale(1.2);
+}
+.head{
+    margin-bottom: 5px;
+    text-transform: capitalize;
+}
+.role{
+    margin-top: 7px;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.role_1{
+    font-size:20px;
+    font-weight: bold;
+}
+.role_2{
+    color:aqua;
+    margin-left:5px;
+    letter-spacing: 1px;;
+    font-size:25px;
+    font-weight:700;
+    width:19ch;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right:2px solid aqua;
+    animation: words 3s steps(19),blink .5s step-end infinite alternate;
+}
+@keyframes words {
+    from{
+        width:0;
+    }
+}
+@keyframes blink{
+    50%{
+        border-color:transparent
+    }
+}
+.about{
+    margin-top:10px;
+    text-align:justify;
+    word-spacing: 3px;
+    font-size:18px;
+}
+.buttons button{
+    margin:20px 20px 20px 0;
+    padding:3px;
+    border-radius: 50%;
+    width:35px;
+    height:35px;
+    border: 1px solid aqua;
+    transition: all .3s ease-in-out;
+    font-size: 20px;
+    background-color:rgb(9, 9, 12);
+}
+.buttons button:hover{
+   transform: translatey(-3px);
+   box-shadow: 2px 2px 10px rgb(21, 255, 0),5px 5px 20px rgb(11, 221, 21), -2px -2px 10px aqua,-5px -5px 20px rgb(57, 163, 163);
+
+}
+.more_about{
+    width:130px;
+    padding:8px; 
+    border-radius: 6px;
+    text-transform: capitalize;
+    font-weight: 500;
+    position: relative;
+    border: 2px solid white;
+    transition: all .3s ease;
+    font-size:16px;
+}
+.more_about a{
+    text-decoration: none;
+    color:aqua;
+}
+.more_about:hover{
+    box-shadow: 2px 2px 10px aqua,5px 5px 20px rgb(57, 163, 163), -2px -2px 10px aqua,-5px -5px 20px rgb(57, 163, 163);
+}
+.container_2{
+    margin-top:50px;
+    width:100%;
+}
+.s_head{
+    width:100%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.s_boxes{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    column-gap: 50px;
+    row-gap: 30px;
+}
+.skills{
+   width:250px;
+   height:250px;
+   position: relative;
+   border-radius: 10px;
+   overflow:hiddeh;
+   transition:all .5s ease;
+   text-align:center;
+   text-transform: capitalize;
+   margin-bottom:15px;
+   font-size: 16px;
+   user-select: none;
+}
+.skills img:hover{
+    transform:scale(1.1);
+}
+.skills img{
+    width:100%;
+    height:100%;
+    border-radius: 10px;
+    border:none;
+    margin-bottom:15px;
+}
+@property --angle{
+    syntax:"<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+.skills::after,.skills::before{
+    content: "";
+    position: absolute;
+    top:50%;
+    left:50%;
+    translate: -50% -50%;
+    width:100%;
+    height:100%;
+    z-index: -1;
+    padding:4px;
+    background: conic-gradient(from var(--angle),transparent 70%,rgb(35, 209, 240));
+    border-radius: 10px;
+    animation:spin 3s linear infinite;
+    border:none;
+}
+.skills::before{
+    filter:blur(1.5rem);
+}
+@keyframes spin {
+    from{
+       --angle:0deg;
+    }
+    to{
+      --angle:360deg;
+    }
+}
+.container_3_sub{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:50px;
+}
+.projecthead{
+    text-align:center;
+}
+.project{
+    width:250px;
+    height:250px;
+    text-align:center;
+    margin:5px 0;
+    position:relative;
+    border:2px solid rgb(58, 57, 57);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top:5px;
+    border-radius:10px;
+    overflow: hidden;
+    position:relative;
+    user-select: none;
+}
+.project a{
+    text-decoration:none;
+    color:black;
+    text-transform:capitalize;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+}
+.project img{
+    width:87%;
+    height:90%;
+    margin-top:10px;
+    background-size:cover;
+    border-radius:5px;
+    overflow:hidden;
+    transition: all .2s ease;
+    box-shadow:2px 2px 7px black,-2px -2px 7px black;
+}
+.project img:hover{
+    transform:scale(1.1);
+}
+.project::before{
+    content:"";
+    width:390px;
+    height:390px;
+    position: absolute;
+    background:conic-gradient(rgb(206, 228, 12),rgb(38, 241, 11),aqua);
+    z-index:-1;
+    animation:animate 6s linear infinite;
+}
+@keyframes animate {
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg)
+    }
+}
+.ttt{
+    width:100%;
+    text-align:center;
+    margin-top:15px;
+}
+.ttt a{
+    padding:5px 10px;
+    border-radius:6px;
+    font-weight:600;
+    border:1px solid black;
+    cursor:pointer;
+    text-decoration: none;
+    color:aqua;
+    border:2px solid green;
+    transition:all .3s ease;
+}
+.ttt a:hover{
+    color:rgb(247, 242, 242);
+    border:2px solid aqua;
+}
+.container_4{
+    margin-top:50px;
+    width:90%;
+    margin:40px auto;
+}
+.contacthead{
+    margin-bottom:15px;
+    text-align: center;
+}
+.contactflex{
+    display:flex;
+    padding-top:10px;
+    gap:30px;
+}
+.contactflex1 h3,p,div{
+    margin-bottom:10px;
+    text-align:justify;
+}
+.contactflex1 h3{
+    font-size:22px;
+}
+.contactflex1 p{
+    font-size: 18px;;
+}
+.contactflex2 input,textarea{
+    margin-bottom: 15px;
+    padding:5px;
+    width:100%;
+    border-radius:4px;
+    border:2px solid rgb(240, 233, 233);
+    outline:none;
+    cursor:pointer;
+    resize: none;
+    background: transparent;
+    color:white;
+}
+.contactflex2 form{
+    text-align:center;
+}
+::placeholder{
+    text-transform: capitalize;
+}
+.contactflex2 button{
+    padding:5px 10px;
+    border-radius:7px;
+    border:2px solid rgb(243, 241, 241);
+    cursor:pointer;
+    font-weight: 600;
+    background-color: rgb(21, 255, 0) !important;
+    color:white;
+    transition: all .3s ease;
+}
+.contactflex2 button:hover{
+    background-color:transparent !important;
+    border:2px solid rgb(240, 248, 248);
+    color:rgb(21, 255, 0);
+}
+}
